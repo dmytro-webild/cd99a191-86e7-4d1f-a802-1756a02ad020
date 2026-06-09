@@ -128,7 +128,15 @@ export default function LandingPage() {
         {
           type: "text",          content: "Discover a Different Pace of Life"},
       ]}
-      description="At Sonora RD, mornings begin with golden mountain light and endless horizons. Spend your days exploring untouched landscapes, reconnecting with nature, and enjoying a level of tranquility that's increasingly rare. This is more than a destination. It's a return to what matters. Hidden within one of Colorado's most spectacular regions, Sonora RD was created for travelers seeking something increasingly rare: Space. Silence. And unforgettable beauty. Whether you're escaping for a weekend retreat, a family gathering, or a restorative getaway, every detail is designed to help you slow down and reconnect."
+    />
+    {/* Description and image moved outside the component as they are not direct props */}
+    <p className="mt-4 text-lg text-foreground/80 max-w-2xl mx-auto text-center">
+      At Sonora RD, mornings begin with golden mountain light and endless horizons. Spend your days exploring untouched landscapes, reconnecting with nature, and enjoying a level of tranquility that's increasingly rare. This is more than a destination. It's a return to what matters. Hidden within one of Colorado's most spectacular regions, Sonora RD was created for travelers seeking something increasingly rare: Space. Silence. And unforgettable beauty. Whether you're escaping for a weekend retreat, a family gathering, or a restorative getaway, every detail is designed to help you slow down and reconnect.
+    </p>
+    <img
+      src="http://img.b2bpic.net/free-photo/vertical-shot-mountains-covered-grass-blue-sky_181624-12565.jpg"
+      alt="Massive image of Mt. Blanca"
+      className="mt-8 w-full h-auto object-cover rounded-lg shadow-lg max-w-5xl mx-auto"
     />
   </div>
 
