@@ -128,8 +128,7 @@ export default function LandingPage() {
         {
           type: "text",          content: "Discover a Different Pace of Life"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/vertical-shot-mountains-covered-grass-blue-sky_181624-12565.jpg"
-      imageAlt="Massive image of Mt. Blanca"
+      description="At Sonora RD, mornings begin with golden mountain light and endless horizons. Spend your days exploring untouched landscapes, reconnecting with nature, and enjoying a level of tranquility that's increasingly rare. This is more than a destination. It's a return to what matters. Hidden within one of Colorado's most spectacular regions, Sonora RD was created for travelers seeking something increasingly rare: Space. Silence. And unforgettable beauty. Whether you're escaping for a weekend retreat, a family gathering, or a restorative getaway, every detail is designed to help you slow down and reconnect."
     />
   </div>
 
@@ -190,10 +189,10 @@ export default function LandingPage() {
           title: "Stargazing",          value: "Experience dark skies untouched by city lights."},
         {
           id: "m3",          icon: Mountain,
-          value: "Discover trails, wildlife, and breathtaking scenery."},
+          title: "Mountain Exploration",          value: "Discover trails, wildlife, and breathtaking scenery."},
         {
           id: "m4",          icon: Flame,
-          value: "End each day surrounded by warmth and silence."},
+          title: "Fireside Evenings",          value: "End each day surrounded by warmth and silence."},
       ]}
       title="Signature Moments"
       description="Curated experiences designed to deepen your connection with nature and create lasting memories at Sonora RD."
@@ -211,8 +210,6 @@ export default function LandingPage() {
       inputPlaceholder="Your Email Address"
       buttonText="Get Updates"
       termsText="By clicking Get Updates you're confirming that you agree with our Terms and Conditions."
-      imageSrc="http://img.b2bpic.net/free-photo/mountains-cloudy-sky_198169-28.jpg"
-      imageAlt="Aerial map of Sonora RD location"
     />
   </div>
 
