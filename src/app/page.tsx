@@ -77,10 +77,10 @@ export default function LandingPage() {
           href: "#about",
         },
       ]}
-      videoSrc="http://img.b2bpic.net/free-photo/people-relaxing-their-wooden-home_23-2151335828.jpg"
+      videoSrc="http://img.b2bpic.net/free-photo/people-relaxing-their-wooden-home_23-2151335828.jpg?_wi=1"
       imageAlt="Cinematic view of Mt. Blanca and luxury retreat"
       mediaAnimation="slide-up"
-      imageSrc="http://img.b2bpic.net/free-photo/people-relaxing-their-wooden-home_23-2151335828.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/people-relaxing-their-wooden-home_23-2151335828.jpg?_wi=2"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/authentic-book-club-scene_23-2150104578.jpg",
